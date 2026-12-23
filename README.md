@@ -1,6 +1,6 @@
 # Multi-Agent Knowledge Graph Audit & Construction System
 
-A comprehensive multi-agent system I developed for building and auditing knowledge graphs from both structured (CSV) and unstructured (Markdown) data sources. This system leverages Google's Agent Development Kit (ADK) with LLM-powered agents to automate the entire knowledge graph lifecycle—from schema design to data validation and entity resolution.
+A comprehensive multi-agent system we developed for building and auditing knowledge graphs from both structured (CSV) and unstructured (Markdown) data sources. This system leverages Google's Agent Development Kit (ADK) with LLM-powered agents to automate the entire knowledge graph lifecycle—from schema design to data validation and entity resolution.
 
 ## 🎯 Project Overview
 
@@ -71,7 +71,7 @@ See `proposed_architecture.md` for detailed architecture documentation.
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/codergoel/Multi-Agent-Knowledge-Graph-Audit-Construction-System.git
+   git clone https://github.com/Medhansh19/Multi-Agent-Knowledge-Graph-Audit-Construction-System.git
    cd Multi-Agent-Knowledge-Graph-Audit-Construction-System
    ```
 
@@ -352,13 +352,9 @@ Optional:
 - [ ] Performance optimization for large datasets
 - [ ] Enhanced error recovery mechanisms
 
-## 📄 License
+## 👤 Authors
 
-[Add your license here]
-
-## 👤 Author
-
-Developed by [Your Name]
+Developed by [Medhansh Sharma](https://github.com/Medhansh19) and [codergoel](https://github.com/codergoel)
 
 ## 🙏 Acknowledgments
 
@@ -369,7 +365,7 @@ Developed by [Your Name]
 
 ## 📞 Contact
 
-[Add your contact information]
+Medhansh Sharma: f20230177@pilani.bits-pilani.ac.in
 
 ---
 
